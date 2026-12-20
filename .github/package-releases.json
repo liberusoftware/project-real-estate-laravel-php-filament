@@ -377,11 +377,11 @@
   },
   "liberusoftware/identity-core-filament": {
     "path": "modules/identity-core-filament",
-    "reference": "4b1cd32a207d3b1c267f236eef87139d3fb700e4",
+    "reference": "5c679dd74ceeb5e4e12928a94480ab5283df17c7",
     "repository": "https://github.com/liberusoftware/module-identity-core-filament",
-    "source_signature": "ecebf2eea53d2f2b393e316069f6d1d4527f6871dabcd3726a95fb6fe336f78d",
-    "source_tree": "e3c6e453e8b15c88b8d76e56a0fd12d89bbf274a",
-    "version": "1.8.1"
+    "source_signature": "8a91c359c905b6c1e54a457dbb938d8a5d8d2ce71a863e17520b2576d93822f0",
+    "source_tree": "5d1299cbbd2d663db19f129a6c68348b44337215",
+    "version": "1.8.4"
   },
   "liberusoftware/identity-core-livewire": {
     "path": "modules/identity-core-livewire",
